@@ -1,0 +1,69 @@
+{
+  "game_version": "2026.11.25.5949",
+  "game_product_commit": "64c3726bd24373931e550030e4ba49c83fb46ed8",
+  "changelog_sha256": "15a837854ac8d1323719f09f4c21072d12b4f91067181c89e9dc9a611d258c81",
+  "loader": "StarMap 0.5.4",
+  "fixture": {
+    "start_system": "SolLite",
+    "saved_system": "Sol",
+    "loaded_system": "Sol",
+    "controlled_vehicle": "Rocket",
+    "exit_code": 0,
+    "destinations": 95,
+    "visited_destinations": 2,
+    "kitten_first_visit_records": 8,
+    "visits_tab_rendered": false,
+    "core_parts": 894,
+    "translated_part_names": 893,
+    "input_captions": 110,
+    "locales_applied": [
+      "zh-CN",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pt-BR",
+      "ru-RU",
+      "de-DE"
+    ],
+    "game_capture_resolution": "1920x1080",
+    "update_server_http_502_observed": true
+  },
+  "screenshots": [
+    {
+      "name": "ksa_20261128_164853_1920x1080.png",
+      "scope": "save list zh-CN",
+      "sha256": "c8ae15e4ae217b5b45b659430b16459f1ca9ffcd357492200afab7f3a7f333bc"
+    },
+    {
+      "name": "ksa_20261128_164901_1920x1080.png",
+      "scope": "destination registry zh-CN",
+      "sha256": "26210235333854ba60ba4d3b13d632358001f8ab2f2b6d2b23ec67de1a7a1a2a"
+    },
+    {
+      "name": "ksa_20261128_164909_1920x1080.png",
+      "scope": "registry zh-CN (before test tab selection)",
+      "sha256": "5054655ae240c5047d9733e225801d691d1d995dacd8719838843cb78c450594"
+    },
+    {
+      "name": "ksa_20261128_164917_1920x1080.png",
+      "scope": "destination registry de-DE (before caption shortening)",
+      "sha256": "ba9ba5cf113bbd3571e5f77284bbd9479d688e0c708d2de962938271edaf7554"
+    },
+    {
+      "name": "ksa_20261128_164946_1920x1080.png",
+      "scope": "after cross-system load",
+      "sha256": "d6ed8d402c2b41b48825606be852e46d0464346ada91206de129e12d39ebfa60"
+    },
+    {
+      "name": "editor-thermal-com.png",
+      "scope": "editor zh-CN thermal parts and center of mass",
+      "sha256": "66f65358c997943cb28bad0800495202949c32006c3625761998536c808f7793"
+    }
+  ],
+  "candidate_archive_sha256": {
+    "KsaBabel-0.2.6.zip": "56b00da365d7688f74cb8f491da246b4a103c6e1f9db3134b9081eb3901a1471",
+    "KsaBabel-0.2.6-5949-Portable.zip": "0b065ff9efe9c68dc71ca65783151a2faa1bee7446cf6003660c93820a4bce73"
+  }
+}

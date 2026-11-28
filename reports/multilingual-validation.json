@@ -1,29 +1,29 @@
 {
-  "source_entries": 6330,
-  "source_game": "2026.11.16.5901",
+  "source_entries": 6594,
+  "source_game": "2026.11.25.5949",
   "meaning": "Record completeness against reviewed Chinese scope; not full-game or native-speaker acceptance.",
   "locales": {
     "ja-JP": {
-      "decisions": 6330,
+      "decisions": 6594,
       "missing": [],
       "unknown": [],
       "sections": {
-        "content": 267,
+        "content": 268,
         "controls": 114,
-        "editor": 169,
+        "editor": 171,
         "hud": 43,
         "literals": 86,
-        "native": 378,
+        "native": 388,
         "planning": 245,
         "startup": 39,
         "tooltips": 171,
         "ui": 193,
-        "utility": 300,
+        "utility": 301,
         "gauges": 86,
         "scoped": 13,
-        "display": 2434,
-        "history": 935,
-        "parts": 857
+        "display": 2528,
+        "history": 1054,
+        "parts": 894
       },
       "identical_to_english": [
         "editor:\nIsp",
@@ -52,33 +52,33 @@
         "5901-display-0087"
       ],
       "review_statuses": {
-        "ai-reviewed": 5190,
-        "machine-checked": 1140
+        "ai-reviewed": 5328,
+        "machine-checked": 1266
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "8370c5008faa3016fa120f8fe81bc8635406c714baaa1b9aa3e7250c934d4168"
+      "runtime_sha256": "35210957730f42fd34dc801f7818e01d4094a3d4fb108f835dbccd0d280ee73a"
     },
     "ru-RU": {
-      "decisions": 6330,
+      "decisions": 6594,
       "missing": [],
       "unknown": [],
       "sections": {
-        "content": 267,
+        "content": 268,
         "controls": 114,
-        "editor": 169,
+        "editor": 171,
         "gauges": 86,
         "hud": 43,
         "literals": 86,
-        "native": 378,
+        "native": 388,
         "planning": 245,
         "scoped": 13,
         "startup": 39,
         "tooltips": 171,
         "ui": 193,
-        "utility": 300,
-        "display": 2434,
-        "history": 935,
-        "parts": 857
+        "utility": 301,
+        "display": 2528,
+        "history": 1054,
+        "parts": 894
       },
       "identical_to_english": [
         "editor:\nIsp",
@@ -103,33 +103,33 @@
         "5801-history-061"
       ],
       "review_statuses": {
-        "ai-reviewed": 5174,
-        "machine-checked": 1156
+        "ai-reviewed": 5312,
+        "machine-checked": 1282
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "0701fc7c913aeec55a965ce805a1d364180d2c9d306f67d200f71f51f4fb9cd8"
+      "runtime_sha256": "93db7b80ed9de2b789a8e1fa2586fc970a22d5dabb25fe9e55301d8c7681b417"
     },
     "de-DE": {
-      "decisions": 6330,
+      "decisions": 6594,
       "missing": [],
       "unknown": [],
       "sections": {
-        "content": 267,
+        "content": 268,
         "controls": 114,
-        "editor": 169,
+        "editor": 171,
         "gauges": 86,
         "hud": 43,
         "literals": 86,
-        "native": 378,
+        "native": 388,
         "planning": 245,
         "scoped": 13,
         "startup": 39,
         "tooltips": 171,
         "ui": 193,
-        "utility": 300,
-        "display": 2434,
-        "history": 935,
-        "parts": 857
+        "utility": 301,
+        "display": 2528,
+        "history": 1054,
+        "parts": 894
       },
       "identical_to_english": [
         "content:Substance:Ar:FullName",
@@ -298,36 +298,38 @@
         "5901-display-0100",
         "5901-display-0101",
         "5901-display-0145",
-        "5901-native-0198"
+        "5901-native-0198",
+        "5949-display-017",
+        "5949-display-030"
       ],
       "review_statuses": {
-        "ai-reviewed": 5180,
-        "machine-checked": 1150
+        "ai-reviewed": 5318,
+        "machine-checked": 1276
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "4fb1958c0aeb2e64e29b133db259756e0623614ca4826fc36affccd5a2f26154"
+      "runtime_sha256": "f68ac721db98bc0199271893af5c11a0756d713b25ce7dbdf49220f531549045"
     },
     "fr-FR": {
-      "decisions": 6330,
+      "decisions": 6594,
       "missing": [],
       "unknown": [],
       "sections": {
-        "content": 267,
+        "content": 268,
         "controls": 114,
-        "editor": 169,
+        "editor": 171,
         "gauges": 86,
         "hud": 43,
         "literals": 86,
-        "native": 378,
+        "native": 388,
         "planning": 245,
         "scoped": 13,
         "startup": 39,
         "tooltips": 171,
         "ui": 193,
-        "utility": 300,
-        "display": 2434,
-        "history": 935,
-        "parts": 857
+        "utility": 301,
+        "display": 2528,
+        "history": 1054,
+        "parts": 894
       },
       "identical_to_english": [
         "content:Substance:Ar:FullName",
@@ -530,36 +532,44 @@
         "5901-display-0096",
         "5901-display-0098",
         "5901-display-0131",
-        "5901-native-0198"
+        "5901-native-0198",
+        "5949-display-014",
+        "5949-display-020",
+        "5949-display-023",
+        "5949-display-026",
+        "5949-display-034",
+        "5949-display-047",
+        "5949-display-054",
+        "5949-display-057"
       ],
       "review_statuses": {
-        "ai-reviewed": 5174,
-        "machine-checked": 1156
+        "ai-reviewed": 5312,
+        "machine-checked": 1282
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "f498829947f19608a986ae0e77b1390b41a252b24659798eaa37bc8c9a25f85f"
+      "runtime_sha256": "c4203dad524e97dcb85a0eadbc2fcfabb9b4bb025448a44e3792e66fc4b39cfc"
     },
     "it-IT": {
-      "decisions": 6330,
+      "decisions": 6594,
       "missing": [],
       "unknown": [],
       "sections": {
-        "content": 267,
+        "content": 268,
         "controls": 114,
-        "editor": 169,
+        "editor": 171,
         "gauges": 86,
         "hud": 43,
         "literals": 86,
-        "native": 378,
+        "native": 388,
         "planning": 245,
         "scoped": 13,
         "startup": 39,
         "tooltips": 171,
         "ui": 193,
-        "utility": 300,
-        "display": 2434,
-        "history": 935,
-        "parts": 857
+        "utility": 301,
+        "display": 2528,
+        "history": 1054,
+        "parts": 894
       },
       "identical_to_english": [
         "content:Substance:Ar:FullName",
@@ -661,33 +671,33 @@
         "5901-display-0168"
       ],
       "review_statuses": {
-        "ai-reviewed": 5176,
-        "machine-checked": 1154
+        "ai-reviewed": 5314,
+        "machine-checked": 1280
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "b1129da46a1ef1c4e9200efd95f78c3c00355e83d9f7f63e52b5d81cd21a8353"
+      "runtime_sha256": "6cea4f9929abcc611cf191f304e1ce6feddd5f72540fc1a60370ce54d99fee4d"
     },
     "es-ES": {
-      "decisions": 6330,
+      "decisions": 6594,
       "missing": [],
       "unknown": [],
       "sections": {
-        "content": 267,
+        "content": 268,
         "controls": 114,
-        "editor": 169,
+        "editor": 171,
         "gauges": 86,
         "hud": 43,
         "literals": 86,
-        "native": 378,
+        "native": 388,
         "planning": 245,
         "scoped": 13,
         "startup": 39,
         "tooltips": 171,
         "ui": 193,
-        "utility": 300,
-        "display": 2434,
-        "history": 935,
-        "parts": 857
+        "utility": 301,
+        "display": 2528,
+        "history": 1054,
+        "parts": 894
       },
       "identical_to_english": [
         "content:GrainGeometry:Progressive:Shape",
@@ -773,33 +783,33 @@
         "5901-native-0202"
       ],
       "review_statuses": {
-        "ai-reviewed": 5174,
-        "machine-checked": 1156
+        "ai-reviewed": 5312,
+        "machine-checked": 1282
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "8349a10b719aaec6bfe1a46c59c15ff41cba2b3c1f76ee31de023a63001d176c"
+      "runtime_sha256": "2ef9d587a7e6ea7b95fd6f9786d6e00c99c6bff8826d133b5bdd0e24002717f2"
     },
     "pt-BR": {
-      "decisions": 6330,
+      "decisions": 6594,
       "missing": [],
       "unknown": [],
       "sections": {
-        "content": 267,
+        "content": 268,
         "controls": 114,
-        "editor": 169,
+        "editor": 171,
         "gauges": 86,
         "hud": 43,
         "literals": 86,
-        "native": 378,
+        "native": 388,
         "planning": 245,
         "scoped": 13,
         "startup": 39,
         "tooltips": 171,
         "ui": 193,
-        "utility": 300,
-        "display": 2434,
-        "history": 935,
-        "parts": 857
+        "utility": 301,
+        "display": 2528,
+        "history": 1054,
+        "parts": 894
       },
       "identical_to_english": [
         "content:GrainGeometry:Progressive:Shape",
@@ -890,11 +900,11 @@
         "5901-display-0087"
       ],
       "review_statuses": {
-        "ai-reviewed": 5174,
-        "machine-checked": 1156
+        "ai-reviewed": 5312,
+        "machine-checked": 1282
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "c8921becef71c20e9570490945c1351f2b99f1c787bbba1a222065f2a00b08c6"
+      "runtime_sha256": "a3efb1f74da03dc873dd3ea862f81c92c6b2811ae2132b9825b45a69a9331f22"
     }
   },
   "errors": [],
