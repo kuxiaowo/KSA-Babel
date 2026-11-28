@@ -1,6 +1,6 @@
 # KSA Babel · 喵语塔
 
-La version candidate 0.2.5 cible KSA 2026.11.16.5901 sous Windows x64 avec StarMap 0.5.4. La version publiée 0.2.4 reste destinée à la build 5801. [5901](../../reports/0.2.5-5901适配与验证.md)
+La version candidate 0.2.6 cible KSA 2026.11.25.5949 sous Windows x64 avec StarMap 0.5.4. La version publiée 0.2.5 reste destinée à la build 5901. [5949](../../reports/0.2.6-5949适配与验证.md)
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja-JP.md) · [Русский](README.ru-RU.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [Español](README.es-ES.md) · [Português (Brasil)](README.pt-BR.md)
 
@@ -8,11 +8,11 @@ La version candidate 0.2.5 cible KSA 2026.11.16.5901 sous Windows x64 avec StarM
 
 Une infrastructure de localisation multilingue pour **Kitten Space Agency**, chargée par StarMap. KSA Babel fournit des packs de langues, un menu de sélection de la langue en jeu, des adaptations de l’affichage et un sous-ensemble de police commun. Il ne remplace ni l’exécutable ni les ressources du jeu.
 
-KSA Babel est un projet multilingue constitué séparément à partir de [KSA-CHINESE](https://github.com/kuxiaowo/KSA-CHINESE). La version actuelle est la **version stable 0.2.4**, compatible uniquement avec **KSA 2026.11.10.5801 sous Windows x64**, pour les empreintes de fichiers vérifiées ; le chargeur utilisé est **StarMap 0.5.4**.
+KSA Babel est un projet multilingue constitué séparément à partir de [KSA-CHINESE](https://github.com/kuxiaowo/KSA-CHINESE). La version actuelle est la **version stable 0.2.5**, compatible uniquement avec **KSA 2026.11.16.5901 sous Windows x64**, pour les empreintes de fichiers vérifiées ; le chargeur utilisé est **StarMap 0.5.4**.
 
 **Révision et mode anglais :** l’auteur n’a personnellement confirmé que la traduction en chinois simplifié. Le japonais, le russe, l’allemand, le français, l’italien, l’espagnol et le portugais brésilien ont été traduits et révisés par GPT dans le contexte de KSA, en utilisant la terminologie aérospatiale de KSP comme référence ; une révision indépendante par des locuteurs natifs reste à faire. Une partie des premières traductions japonaises provient de KsaUiLanguages sous MIT, avec attribution conservée. Le mode anglais affiche les textes anglais originaux de KSA et conserve le menu `Language` ajouté par le mod. Les 11 modèles dynamiques servent à la composition multilingue et au retour à l’original ; ils ne correspondent pas à 11 textes anglais réécrits.
 
-**Édition chinoise :** [KSA Chinese / KSA-CHINESE](https://github.com/kuxiaowo/KSA-CHINESE), ID `KsaChinese`, permet de choisir entre anglais et chinois simplifié. Version actuelle : [v0.1.8](https://github.com/kuxiaowo/KSA-CHINESE/releases/tag/v0.1.8), archive standard `KsaChinese-0.1.8.zip`, pour les fichiers vérifiés de KSA 2026.11.10.5801 sous Windows x64 et StarMap 0.5.4. Elle possède sa propre [entrée Borea](https://github.com/KSAModding/content-index/blob/main/listings/KsaChinese.toml). Babel est la mod indépendant à neuf langues, ID `KsaBabel`. N’activez pas les deux dans le même profil.
+**Édition chinoise :** [KSA Chinese / KSA-CHINESE](https://github.com/kuxiaowo/KSA-CHINESE), ID `KsaChinese`, permet de choisir entre anglais et chinois simplifié. Version actuelle : [v0.1.9](https://github.com/kuxiaowo/KSA-CHINESE/releases/tag/v0.1.9), archive standard `KsaChinese-0.1.9.zip`, pour les fichiers vérifiés de KSA 2026.11.16.5901 sous Windows x64 et StarMap 0.5.4. Elle possède sa propre [entrée Borea](https://github.com/KSAModding/content-index/blob/main/listings/KsaChinese.toml). Babel est la mod indépendant à neuf langues, ID `KsaBabel`. N’activez pas les deux dans le même profil.
 
 0.2.4 ajoute 265 entrées pour KSA 5801 : météo spatiale et CME, HDR, irradiation, récupération et retraite de l’équipage, blindage et pression, ainsi que 156 notes de mise à jour. Toutes les nouvelles traductions, y compris le chinois, ont une révision contextuelle par IA, sans confirmation personnelle de l’auteur ni validation indépendante par des locuteurs natifs. La confirmation antérieure concerne seulement l’ancien périmètre chinois. Voir le rapport 0.2.4 pour les essais en jeu et leurs limites. [0.2.4](../../reports/0.2.4-5801适配与验证.md)
 
@@ -26,10 +26,10 @@ Le périmètre actuel comprend l’interface, les infobulles, les pièces, les s
 
 ## Installation
 
-Téléchargez les fichiers depuis [les versions de KSA Babel](https://github.com/kuxiaowo/KSA-Babel/releases). Les paquets 0.2.4 sont des versions stables.
+Téléchargez les fichiers depuis [les versions de KSA Babel](https://github.com/kuxiaowo/KSA-Babel/releases). Les paquets 0.2.5 sont des versions stables.
 
-- **Avec StarMap/Borea déjà installé :** utilisez `KsaBabel-0.2.4.zip` ; placez son dossier `KsaBabel` dans le répertoire `mods` du profil choisi, puis activez ce mod. Consultez [l’installation standard](../../README-生态安装.md).
-- **Avec le lanceur inclus :** extrayez `KsaBabel-0.2.4-5801-Portable.zip` dans le dossier contenant `KSA.exe`, puis lancez `KsaBabel/KsaBabelLauncher.exe`. Consultez [l’installation portable](../../README-便携Mod.md). Le runtime .NET 10 x64 est requis.
+- **Avec StarMap/Borea déjà installé :** utilisez `KsaBabel-0.2.6.zip` ; placez son dossier `KsaBabel` dans le répertoire `mods` du profil choisi, puis activez ce mod. Consultez [l’installation standard](../../README-生态安装.md).
+- **Avec le lanceur inclus :** extrayez `KsaBabel-0.2.6-5949-Portable.zip` dans le dossier contenant `KSA.exe`, puis lancez `KsaBabel/KsaBabelLauncher.exe`. Consultez [l’installation portable](../../README-便携Mod.md). Le runtime .NET 10 x64 est requis.
 
 À partir de 0.2.1, l’identifiant du mod, les répertoires d’installation et le préfixe des archives sont **`KsaBabel`** ; l’assembly du plugin est `KsaBabel.dll` et le lanceur portable est `KsaBabel/KsaBabelLauncher.exe`. La langue est enregistrée dans `KsaBabel/settings.json` du profil actuel. Au premier démarrage, uniquement si ce nouveau fichier n’existe pas, Babel importe une valeur `locale` valide depuis l’ancien `KsaChinese/settings.json` du même profil. Les nouveaux paramètres existants ne sont jamais écrasés et l’ancien fichier n’est pas modifié.
 

@@ -1,6 +1,6 @@
 # KSA Babel · 喵语塔
 
-La versión candidata 0.2.5 es compatible con KSA 2026.11.16.5901 para Windows x64 y StarMap 0.5.4. La versión publicada 0.2.4 corresponde a la compilación 5801. [5901](../../reports/0.2.5-5901适配与验证.md)
+La versión candidata 0.2.6 es compatible con KSA 2026.11.25.5949 para Windows x64 y StarMap 0.5.4. La versión publicada 0.2.5 corresponde a la compilación 5901. [5949](../../reports/0.2.6-5949适配与验证.md)
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja-JP.md) · [Русский](README.ru-RU.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [Español](README.es-ES.md) · [Português (Brasil)](README.pt-BR.md)
 
@@ -8,11 +8,11 @@ La versión candidata 0.2.5 es compatible con KSA 2026.11.16.5901 para Windows x
 
 Un marco de localización multilingüe para **Kitten Space Agency**, cargado mediante StarMap. KSA Babel proporciona paquetes de idiomas, un menú de idiomas dentro del juego, adaptadores de visualización y una fuente compartida con un subconjunto de caracteres. No sustituye el ejecutable ni los recursos del juego.
 
-KSA Babel es un proyecto multilingüe independiente derivado de [KSA-CHINESE](https://github.com/kuxiaowo/KSA-CHINESE). La versión actual es la **versión estable 0.2.4** y solo es compatible con **KSA 2026.11.10.5801 para Windows x64**, con los hashes de archivo comprobados. Utiliza **StarMap 0.5.4** como cargador.
+KSA Babel es un proyecto multilingüe independiente derivado de [KSA-CHINESE](https://github.com/kuxiaowo/KSA-CHINESE). La versión actual es la **versión estable 0.2.5** y solo es compatible con **KSA 2026.11.16.5901 para Windows x64**, con los hashes de archivo comprobados. Utiliza **StarMap 0.5.4** como cargador.
 
 **Revisión y modo inglés:** el autor solo ha confirmado personalmente la traducción al chino simplificado. Japonés, ruso, alemán, francés, italiano, español y portugués brasileño fueron traducidos y revisados por GPT en el contexto de KSA, tomando como referencia la terminología aeroespacial de KSP; todavía falta una revisión independiente de hablantes nativos. Parte de las traducciones japonesas iniciales procede de KsaUiLanguages bajo MIT, con los créditos conservados. El modo inglés muestra el texto inglés original de KSA y mantiene el menú `Language` añadido por el mod. Las 11 plantillas dinámicas sirven para componer texto multilingüe y volver al original, no significan 11 textos ingleses reescritos.
 
-**Edición china:** [KSA Chinese / KSA-CHINESE](https://github.com/kuxiaowo/KSA-CHINESE), ID `KsaChinese`, permite elegir inglés o chino simplificado. La versión actual es [v0.1.8](https://github.com/kuxiaowo/KSA-CHINESE/releases/tag/v0.1.8), archivo estándar `KsaChinese-0.1.8.zip`, para los archivos verificados de KSA 2026.11.10.5801 en Windows x64 y StarMap 0.5.4. Tiene su propia [entrada Borea](https://github.com/KSAModding/content-index/blob/main/listings/KsaChinese.toml). Babel es la mod independiente con nueve idiomas e ID `KsaBabel`. No actives ambos mods en el mismo perfil.
+**Edición china:** [KSA Chinese / KSA-CHINESE](https://github.com/kuxiaowo/KSA-CHINESE), ID `KsaChinese`, permite elegir inglés o chino simplificado. La versión actual es [v0.1.9](https://github.com/kuxiaowo/KSA-CHINESE/releases/tag/v0.1.9), archivo estándar `KsaChinese-0.1.9.zip`, para los archivos verificados de KSA 2026.11.16.5901 en Windows x64 y StarMap 0.5.4. Tiene su propia [entrada Borea](https://github.com/KSAModding/content-index/blob/main/listings/KsaChinese.toml). Babel es la mod independiente con nueve idiomas e ID `KsaBabel`. No actives ambos mods en el mismo perfil.
 
 0.2.4 añade 265 registros para KSA 5801: meteorología espacial y CME, HDR, dosis, recuperación y jubilación de tripulantes, blindaje y presión, y 156 notas de cambios. Todas las nuevas traducciones, incluido el chino, tienen revisión contextual por IA, sin confirmación personal del autor ni revisión independiente de hablantes nativos. La confirmación anterior solo cubre el chino previo. Las pruebas en juego y sus límites figuran en el informe 0.2.4. [0.2.4](../../reports/0.2.4-5801适配与验证.md)
 
@@ -26,10 +26,10 @@ El alcance de esta versión incluye la interfaz, las ayudas, las piezas, las sus
 
 ## Instalación
 
-Descarga los archivos de [KSA Babel Releases](https://github.com/kuxiaowo/KSA-Babel/releases). Los paquetes 0.2.4 son versiones estables.
+Descarga los archivos de [KSA Babel Releases](https://github.com/kuxiaowo/KSA-Babel/releases). Los paquetes 0.2.5 son versiones estables.
 
-- **Con StarMap/Borea ya instalado:** utiliza `KsaBabel-0.2.4.zip`; coloca su carpeta `KsaBabel` en el directorio `mods` del perfil seleccionado y activa el mod. Consulta la [instalación estándar](../../README-生态安装.md).
-- **Con lanzador incluido:** extrae `KsaBabel-0.2.4-5801-Portable.zip` en la carpeta que contiene `KSA.exe` y ejecuta `KsaBabel/KsaBabelLauncher.exe`. Consulta la [instalación portátil](../../README-便携Mod.md). Requiere .NET 10 x64 Runtime.
+- **Con StarMap/Borea ya instalado:** utiliza `KsaBabel-0.2.6.zip`; coloca su carpeta `KsaBabel` en el directorio `mods` del perfil seleccionado y activa el mod. Consulta la [instalación estándar](../../README-生态安装.md).
+- **Con lanzador incluido:** extrae `KsaBabel-0.2.6-5949-Portable.zip` en la carpeta que contiene `KSA.exe` y ejecuta `KsaBabel/KsaBabelLauncher.exe`. Consulta la [instalación portátil](../../README-便携Mod.md). Requiere .NET 10 x64 Runtime.
 
 A partir de 0.2.1, el ID del mod, los directorios de instalación y el prefijo de los archivos son **`KsaBabel`**; el ensamblado del complemento es `KsaBabel.dll` y el lanzador portátil es `KsaBabel/KsaBabelLauncher.exe`. El idioma se guarda en `KsaBabel/settings.json` del perfil actual. En el primer inicio, solo si ese archivo nuevo no existe, Babel importa un valor `locale` válido del antiguo `KsaChinese/settings.json` del mismo perfil. No se sobrescriben las nuevas preferencias existentes ni se modifica el archivo antiguo.
 

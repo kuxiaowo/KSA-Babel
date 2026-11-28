@@ -1,15 +1,15 @@
-KSA Babel · 喵语塔 0.2.5 — 5901 九语种开发版
+KSA Babel · 喵语塔 0.2.6 — 5949 九语种开发版
 
 项目与下载：https://github.com/kuxiaowo/KSA-Babel
 独立模组ID、安装目录与包名前缀为KsaBabel；插件程序集为KsaBabel.dll。
 便携启动器为KsaBabel/KsaBabelLauncher.exe。
 旧KsaChinese启用时Babel拒绝激活；请先禁用旧模组。
-本项目已有独立的Borea公共目录条目KsaBabel；0.2.4通过stable通道正式发布。
+本项目已有独立的Borea公共目录条目KsaBabel；0.2.5通过stable通道正式发布。
 
-仅适配 compatibility.json 中检查过的 KSA 2026.11.16.5901 文件。
+仅适配 compatibility.json 中检查过的 KSA 2026.11.25.5949 文件。
 通过 StarMap 0.5.4 加载，需要 .NET 10 x64 Runtime。
 标准包供 StarMap/Borea 安装，见 README-生态安装.md；加载器需单独安装。
-标准包名为KsaBabel-0.2.5.zip，便携包名为KsaBabel-0.2.5-5901-Portable.zip。
+标准包名为KsaBabel-0.2.6.zip，便携包名为KsaBabel-0.2.6-5949-Portable.zip。
 便携包的启动和卸载说明位于游戏目录下 KsaBabel/README-便携Mod.md；
 README-安装卸载.md 为 5602 旧版独立安装流程，不适用于本版。
 
@@ -21,7 +21,7 @@ Italiano、Español、Português (Brasil)，默认值由 language.json 决定。
 原生文本从 JSON native 字典通过提供器接入；zh-CN.resx 是同底稿导出的资源表，
 resx 不单独激活显示，主要界面也需要代码补丁。
 未审、缺失或上下文冲突的译文回退原文；未知游戏或依赖哈希安全禁用。
-本版为软件正式发布；翻译覆盖仍有限，七种新增语言各覆盖现有5051条简中审核记录，并有11个动态模板。
+本版为开发候选版。七种扩展语言覆盖简中审核底稿的启用记录，并各有 11 个动态模板。
 此前只有旧版简体中文范围由维护者本人确认；其他七种语言由GPT结合KSA语境、参考KSP航天术语翻译/复核，尚无独立母语审校。
 英文模式使用游戏原有英文与新增Language菜单；条目齐全不等于全游戏覆盖或语言质量验收。
 初始翻译覆盖与运行验证限制见 reports/0.2.0-九语种翻译与验证.md；
@@ -34,4 +34,4 @@ resx 不单独激活显示，主要界面也需要代码补丁。
 本包不含游戏DLL、原Core资源、反编译源码、KSP字典或个人存档。
 
 
-5901 适配重做的生命保障窗口、物资转移、任务和乘员计划、物资装载与发射警告、乘员倒计时和探测器电源。更新日志包含 311 行正文。
+5949 新增存档星系列、跨星系载入及显存提示、目的地注册表与到访记录、生命保障任务计时、热防护类别与零件、编辑器质心标记和发动机设计器显示词。游戏内 5949 更新日志共 119 行。
