@@ -24,3 +24,7 @@ KSP 词典或说明文字进入运行包；公开镜像来源与核对局限见 
 - 正式封面为 `docs/branding/ksa-babel-cover-v3.png`，使用 AI 工具参考实机截图再创作；原始提示词与来源见 `docs/branding/`。封面及其缩放导出采用独立美术声明 `LicenseRef-KSA-Babel-Cover`，保留游戏元素权利，不继承模组包的 MIT/OFL 组合许可，详见 `docs/branding/ARTWORK-NOTICE.md`。
 
 运行需要已安装的 Microsoft .NET 10 x64 Runtime；本包不包含 .NET 安装器、SDK 或游戏运行时。
+
+## 6067
+
+Simplified Chinese translation decisions and the initial 6067 compatibility changes are adapted from [cxxy161's KSA-CHINESE PR #19](https://github.com/kuxiaowo/KSA-CHINESE/pull/19) at `085f5a6bfb952c033742d97bea7b9e2b80f4cebd` under the project's MIT license. The contributor credits DS for code and Hydregen for secondary review. The Windows fingerprint, display inventory, additional translations and tests are maintained separately here.

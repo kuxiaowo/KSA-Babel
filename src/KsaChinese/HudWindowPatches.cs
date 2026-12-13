@@ -38,6 +38,7 @@ public static class HudWindowTitlePatch
                 return Runtime.DynamicText("Profiler.CpuPrefix","CPU Profiler - ")+original[15..];
             return ExpandedUi.Menu(original);
         }
+        if (type.DeclaringType == typeof(VehicleMissionPlannerWindow) || type.DeclaringType == typeof(DestinationBrowserWindow)) return ExpandedUi.Menu(original);
         if (!IsKnownWindow(window)) return original;
         string utility=Runtime.UtilityMenuText(original);
         return utility!=original ? utility : Runtime.HudMenuText(original);
@@ -73,9 +74,11 @@ public static class HudWindowTitlePatch
     }
 }
 
-[HarmonyPatch(typeof(ConsoleStyle), "BeginWindowCore")]
+[HarmonyPatch]
 public static class HudConsoleTitlePatch
 {
+    public static MethodBase TargetMethod() => WindowTitleTargets.Core();
+
     [HarmonyPrefix]
     public static void Localize(ReadOnlySpan<char> signature, ref ReadOnlySpan<char> title)
     {
