@@ -17,7 +17,7 @@ LOCALES = {
     'pt-BR': 'Português (Brasil)',
 }
 BRACES = re.compile(r'\{[^{}]+\}')
-PRINTF = re.compile(r'%(?:[-+ #0]*\d*(?:\.\d+)?(?:ll|l|h)?[diuoxXfFeEgGaAcsp])')
+PRINTF = re.compile(r'%(?! of\b)(?:[-+ #0]*\d*(?:\.\d+)?(?:ll|l|h)?[diuoxXfFeEgGaAcsp])')
 MARKUP = re.compile(r'<[^>]*>')
 
 def main():
@@ -29,6 +29,7 @@ def main():
     game_version = json.loads((ROOT/'assets/KsaBabel/compatibility.json').read_text(encoding='utf-8'))['version']
     game_build = game_version.rsplit('.', 1)[-1]
     source = [json.loads(line) for line in (ROOT/f'translations/reviewed-{game_build}.jsonl').read_text(encoding='utf-8').splitlines()]
+    retired = {r['id'] for r in source if r['review_status']=='retired' and r.get('retired_in') == game_build}
     source = {row['id']: row for row in source if row['review_status'] == 'reviewed'}
     sections = list(json.loads((ROOT/'assets/KsaBabel/Locales/zh-CN.json').read_text(encoding='utf-8')))
     sections = [s for s in sections if s not in ('locale','displayName','fontFile','dynamic')]
@@ -46,6 +47,9 @@ def main():
                 if row['id'] in decisions:
                     raise ValueError(f'Duplicate decision: {locale} {row["id"]} ({path.name}:{n})')
                 decisions[row['id']] = row
+        # Preserve the archived decisions for superseded game strings.
+        for ident in retired:
+            decisions.pop(ident, None)
         unknown = sorted(set(decisions)-set(source))
         missing = sorted(set(source)-set(decisions))
         pack = {'locale':locale, 'displayName':name, 'fontFile':'KsaUiNotoSC.ttf'}
@@ -68,7 +72,12 @@ def main():
             en = original['english']
             if original['section'] != 'parts':
                 patterns = [('placeholders',BRACES),('markup',MARKUP)]
-                if original['section'] != 'history': patterns.append(('printf',PRINTF))
+                # These three prose percentages are rendered as unformatted text.
+                if ident in ('6067-native-129','6067-display4-006','6067-display5-043'):
+                    if value.count('%') != en.count('%'):
+                        report['errors'].append([locale, ident, 'percentage'])
+                elif original['section'] != 'history':
+                    patterns.append(('printf',PRINTF))
                 for label,pattern in patterns:
                     expected_tokens, actual_tokens = pattern.findall(en), pattern.findall(value)
                     if (expected_tokens != actual_tokens if label=='markup' else

@@ -62,6 +62,9 @@ public sealed partial class Driver
         if(!IsIsolatedProfile(Environment.GetEnvironmentVariable("KSA_SMOKE_PROJECT_ROOT"), path))
             throw new InvalidOperationException("Set KSA_SMOKE_PROJECT_ROOT to the project root; smoke profiles must be inside its work/test-profile or work/test-profile-* directory, without junctions.");
         var patch=new Harmony("local.ksa.chinese.smoke");
+        if (Environment.GetEnvironmentVariable("KSA_SMOKE_6067") == "review")
+            patch.Patch(AccessTools.Method(typeof(KSA.Program), "DrawMenuBar"),
+                postfix: new HarmonyMethod(typeof(Driver), nameof(SignalPanel)));
         if (Environment.GetEnvironmentVariable("KSA_SMOKE_5949") is "review" or "visual")
             patch.Patch(AccessTools.Method(typeof(DestinationRegistryWindow), nameof(DestinationRegistryWindow.Draw)),
                 transpiler: new HarmonyMethod(typeof(Driver), nameof(FixtureTabRenderer)));
@@ -186,6 +189,11 @@ public sealed partial class Driver
         double t=Timer.Elapsed.TotalSeconds;
         try
         {
+            if (Environment.GetEnvironmentVariable("KSA_SMOKE_6067") is { Length: > 0 } mode6067)
+            {
+                Frame6067(mode6067, t);
+                return;
+            }
             if (Environment.GetEnvironmentVariable("KSA_SMOKE_5949") is { Length: > 0 } mode5949)
             {
                 Update5949Frame(mode5949, t);

@@ -1,9 +1,9 @@
 {
   "source": "https://github.com/google/fonts/tree/main/ofl/notosanssc",
   "source_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
-  "subset_sha256": "8b7c9f85ee1b2aeb00b949e18e48893961f087c9f0d2a7d01e48a0076c675bb5",
-  "mapped_codepoints": 2706,
-  "required_codepoints": 2706,
+  "subset_sha256": "692d6f2cea2e278cca9f1db53fa24aadb0d263c1541dc9de8aaf4ca5dcfa80ef",
+  "mapped_codepoints": 2744,
+  "required_codepoints": 2744,
   "missing_codepoints": [],
   "scope": "all runtime translation keys and values plus Han characters in plugin source; UI/tooltip/gauge share this subset; arbitrary player names may need additional characters",
   "license": "SIL OFL 1.1"
