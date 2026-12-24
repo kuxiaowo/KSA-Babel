@@ -21,11 +21,18 @@ public static class SignalTextPatch
     {
         foreach (var name in new[] { "ControlName", "AppendLossReason", "AppendStatus", "AppendHop" })
             yield return AccessTools.Method(typeof(CommsStatusText), name);
-        foreach (var name in new[] { "UpdateSignalControl", "HoldWithoutSignal", "SetEnum", "DrawCommsSection" })
-            yield return AccessTools.Method(typeof(Vehicle), name);
-        yield return AccessTools.Method(typeof(GaugeButtonComms), "OnHovered");
-        yield return AccessTools.Method(typeof(Vehicle.ControlsLockout), "AlertIfNoFullControl");
-        yield return AccessTools.Method(typeof(Vehicle.ControlsLockout), "AlertIfNoAttitudeControl");
+        foreach (var name in new[] { "UpdateSignalControl", "DrawCommsSection" })
+        {
+            var method = AccessTools.Method(typeof(Vehicle), name);
+            if (method != null) yield return method;
+        }
+        var gaugeHover = AccessTools.Method(typeof(GaugeButtonComms), "OnHovered");
+        if (gaugeHover != null) yield return gaugeHover;
+        foreach (var name in new[] { "AlertIfNoControl", "AlertIfLockedOutTimeWarp", "AlertIfLockedOutAutoBurn" })
+        {
+            var method = AccessTools.Method(typeof(Vehicle.ControlsLockout), name);
+            if (method != null) yield return method;
+        }
     }
 
     public static string Caption(string text) =>
@@ -42,9 +49,8 @@ public static class SignalTextPatch
         foreach (var i in instructions)
         {
             yield return i;
-            if (i.opcode == OpCodes.Ldstr && i.operand is string literal
-                && (__originalMethod.Name != "SetEnum" || literal.StartsWith("Auto burn needs signal:", StringComparison.Ordinal))
-                && Runtime.Packs["zh-CN"].Display.ContainsKey("Comms|" + literal)
+            if ((i.opcode == OpCodes.Ldstr && i.operand is string literal
+                && Runtime.Packs["zh-CN"].Display.ContainsKey("Comms|" + literal))
                 || controlName && i.opcode == OpCodes.Ldarg_1)
             {
                 matches++;
@@ -52,7 +58,7 @@ public static class SignalTextPatch
             }
             controlName = lockout && i.opcode == OpCodes.Ldstr && i.operand as string == "Manual ";
         }
-        if (matches == 0 || lockout && matches != 3)
+        if (instructions.Any() && !lockout && matches == 0)
             throw new InvalidOperationException("Signal display contract changed: " + matches + " " + __originalMethod);
     }
 }

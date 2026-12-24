@@ -1,6 +1,6 @@
 {
   "source_entries": 7241,
-  "source_game": "2026.12.7.6067",
+  "source_game": "2026.12.16.6121",
   "meaning": "Record completeness against reviewed Chinese scope; not full-game or native-speaker acceptance.",
   "locales": {
     "ja-JP": {
@@ -64,7 +64,7 @@
         "machine-checked": 1724
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "c135516859810092fee4ac54048a7d6289d9d3ad5a15498b916822c24b02221b"
+      "runtime_sha256": "9761747b6903172d73b7b1fe288e9a9b5471e45a4084caee1afb78b3a77dabe1"
     },
     "ru-RU": {
       "decisions": 7241,
@@ -126,7 +126,7 @@
         "machine-checked": 1740
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "ff8843f60ddd96eeaa000f1d10a7b149bcdf473965d47250108f9ddd0d8cfcf8"
+      "runtime_sha256": "5531cb3c63e1ec60b680fa30ba4fe9d143228a1230c1e6b53464a632cac857e8"
     },
     "de-DE": {
       "decisions": 7241,
@@ -340,7 +340,7 @@
         "machine-checked": 1734
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "5c65743a44cd9d3dc0c48e9235c395f91580893b1a2789f3dfa339779b37a260"
+      "runtime_sha256": "b0f6efb2dabb6f5de0d8d20c7d91758dff989a1f67ff8a3c151e61812f94a945"
     },
     "fr-FR": {
       "decisions": 7241,
@@ -593,7 +593,7 @@
         "machine-checked": 1740
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "8e766b862b323cde580737eebf205fcded4e100b352a3c2f27cd6e244d43befa"
+      "runtime_sha256": "478ff5a3ee33b092bb53143afe55984984412c55682ce17f528ed85d7e399afe"
     },
     "it-IT": {
       "decisions": 7241,
@@ -725,7 +725,7 @@
         "machine-checked": 1738
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "fbcc02bd76bcb70028736efcb809da308cc75049d7b0f6ea3a721721f925d3b5"
+      "runtime_sha256": "cad9962377f24fcef2f12759f270301197df85cedc3b67a7c5b089b53bcfed15"
     },
     "es-ES": {
       "decisions": 7241,
@@ -843,7 +843,7 @@
         "machine-checked": 1740
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "a9865dc73b0650e13b85afb57be65287bf20b00a3da8d0087486ebec0c1a6340"
+      "runtime_sha256": "c694d888f2b65865d2f4cb5210fc91d985798eb39bdc9fce4a950b3a002a0a05"
     },
     "pt-BR": {
       "decisions": 7241,
@@ -965,7 +965,7 @@
         "machine-checked": 1740
       },
       "review_status": "Independent native-language review pending",
-      "runtime_sha256": "395504d2190f65d75462d9c7c6a28074387c65f87b95bb2ccf7daaa381072c99"
+      "runtime_sha256": "0c7fd3f1ef039041f360e2578ad34a8f22669a92704abe12f32d337d2395b295"
     }
   },
   "errors": [],

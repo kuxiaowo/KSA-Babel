@@ -1,6 +1,6 @@
 # KSA Babel · 喵语塔
 
-La versión candidata 0.2.7 es compatible con KSA 2026.12.7.6067 para Windows x64 y StarMap 0.5.4. La versión publicada 0.2.6 corresponde a la compilación 5949. [6067](../../reports/0.2.7-6067适配与验证.md)
+La versión candidata 0.2.7 es compatible con KSA 2026.12.16.6121 para Windows x64 y StarMap 0.5.4. La versión publicada 0.2.6 corresponde a la compilación 5949. [6067](../../reports/0.2.8-6121适配与验证.md)
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja-JP.md) · [Русский](README.ru-RU.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [Español](README.es-ES.md) · [Português (Brasil)](README.pt-BR.md)
 
@@ -28,8 +28,8 @@ El alcance de esta versión incluye la interfaz, las ayudas, las piezas, las sus
 
 Descarga los archivos de [KSA Babel Releases](https://github.com/kuxiaowo/KSA-Babel/releases). Los paquetes 0.2.6 son versiones estables.
 
-- **Con StarMap/Borea ya instalado:** utiliza `KsaBabel-0.2.7.zip`; coloca su carpeta `KsaBabel` en el directorio `mods` del perfil seleccionado y activa el mod. Consulta la [instalación estándar](../../README-生态安装.md).
-- **Con lanzador incluido:** extrae `KsaBabel-0.2.7-6067-Portable.zip` en la carpeta que contiene `KSA.exe` y ejecuta `KsaBabel/KsaBabelLauncher.exe`. Consulta la [instalación portátil](../../README-便携Mod.md). Requiere .NET 10 x64 Runtime.
+- **Con StarMap/Borea ya instalado:** utiliza `KsaBabel-0.2.8.zip`; coloca su carpeta `KsaBabel` en el directorio `mods` del perfil seleccionado y activa el mod. Consulta la [instalación estándar](../../README-生态安装.md).
+- **Con lanzador incluido:** extrae `KsaBabel-0.2.8-6121-Portable.zip` en la carpeta que contiene `KSA.exe` y ejecuta `KsaBabel/KsaBabelLauncher.exe`. Consulta la [instalación portátil](../../README-便携Mod.md). Requiere .NET 10 x64 Runtime.
 
 A partir de 0.2.1, el ID del mod, los directorios de instalación y el prefijo de los archivos son **`KsaBabel`**; el ensamblado del complemento es `KsaBabel.dll` y el lanzador portátil es `KsaBabel/KsaBabelLauncher.exe`. El idioma se guarda en `KsaBabel/settings.json` del perfil actual. En el primer inicio, solo si ese archivo nuevo no existe, Babel importa un valor `locale` válido del antiguo `KsaChinese/settings.json` del mismo perfil. No se sobrescriben las nuevas preferencias existentes ni se modifica el archivo antiguo.
 

@@ -29,7 +29,11 @@ def main():
     game_version = json.loads((ROOT/'assets/KsaBabel/compatibility.json').read_text(encoding='utf-8'))['version']
     game_build = game_version.rsplit('.', 1)[-1]
     source = [json.loads(line) for line in (ROOT/f'translations/reviewed-{game_build}.jsonl').read_text(encoding='utf-8').splitlines()]
-    retired = {r['id'] for r in source if r['review_status']=='retired' and r.get('retired_in') == game_build}
+    # A new build inherits the reviewed ledger, including decisions for
+    # strings retired by earlier builds. Remove every retired record from the
+    # active multilingual decision set rather than only records retired in the
+    # current build.
+    retired = {r['id'] for r in source if r['review_status']=='retired'}
     source = {row['id']: row for row in source if row['review_status'] == 'reviewed'}
     sections = list(json.loads((ROOT/'assets/KsaBabel/Locales/zh-CN.json').read_text(encoding='utf-8')))
     sections = [s for s in sections if s not in ('locale','displayName','fontFile','dynamic')]
@@ -55,6 +59,18 @@ def main():
         pack = {'locale':locale, 'displayName':name, 'fontFile':'KsaUiNotoSC.ttf'}
         pack.update({s:{} for s in sections})
         pack['dynamic'] = {key:values[locale] for key,values in dynamic.items()}
+        # Keep native keys introduced by the current game build when they do
+        # not yet have a reviewed ledger row. Their values are explicit
+        # runtime fallbacks or translations maintained in the locale JSON.
+        existing_path = ROOT/f'assets/KsaBabel/Locales/{locale}.json'
+        if existing_path.is_file():
+            existing_pack = json.loads(existing_path.read_text(encoding='utf-8'))
+            existing_native = existing_pack.get('native', {})
+            pack['native'].update({key: value for key, value in existing_native.items()
+                                   if key not in pack['native']})
+            existing_display = existing_pack.get('display', {})
+            pack['display'].update({key: value for key, value in existing_display.items()
+                                    if key not in pack['display']})
         for key, values in dynamic.items():
             if collections.Counter(BRACES.findall(values['en-US'])) != collections.Counter(BRACES.findall(values[locale])):
                 report['errors'].append([locale,key,'dynamic placeholders'])

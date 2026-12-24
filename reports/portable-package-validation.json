@@ -1,8 +1,8 @@
 {
-  "archive": "KsaBabel-0.2.7-6067-Portable.zip",
-  "sha256": "3cedd389ef6e42dbf41ea4aab7361ee9acf6c95ee3e28d5be777ae57cb5f79bf",
+  "archive": "KsaBabel-0.2.8-6121-Portable.zip",
+  "sha256": "d8c12abb29d0140b252d24790b16db445a2b07d621d672ee0998c4744c1514f2",
   "files": 45,
-  "bytes": 3947989,
+  "bytes": 3953167,
   "game_binaries_included": false,
   "player_data_included": false
 }

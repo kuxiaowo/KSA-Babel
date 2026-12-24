@@ -558,7 +558,16 @@
     "LaunchMenuTooltipShortTanks": "空気と水は船のタンクから来ます。「在庫すべて」はタンクが収容できる範囲まで充填します。タンク容量を追加するには機体エディターが必要です。",
     "LifeSupportTooltipFillTanks": "船全体の空気タンクと水タンクを、乗組員計画に加え {Margin}% の余剰分まで満たすか、それが不足する場合は満タンまで満たします。タンクは決して空にはなりません。",
     "LifeSupportTooltipTankSupply": "空気と水は、全船が共有するタンクから供給されます。現在のタンク内保有量、満タン時の保有量、およびミッションと余剰分を合わせた必要量を考慮します。役割親和性に「Air（空気）」または「Water（水）」が含まれているタンクのみがカウントされます。",
-    "LifeSupportTooltipTankMissing": "たとえ全タンクが満タンであっても、船のタンクはミッションと余剰分をカバーできません。タンクを追加し、部品ウィンドウでその役割親和性をこの供給に設定してください。"
+    "LifeSupportTooltipTankMissing": "たとえ全タンクが満タンであっても、船のタンクはミッションと余剰分をカバーできません。タンクを追加し、部品ウィンドウでその役割親和性をこの供給に設定してください。",
+    "AlertVehicleMissionReplanNoSignal": "Mission Planner dropped the re-aimed burns after step {Step}: no signal. Re-plan them in the Mission Planner once in contact.",
+    "AlertVehicleMissionCorrectionNoSignal": "Mission Planner dropped the correction for step {Step}: no signal. Re-plan it in the Mission Planner once in contact.",
+    "VehicleMissionTooltipUploadArrives": "This burn's last change is on its way to the vehicle. Until it arrives the vehicle flies the burn as it was before, or not at all if the burn is new.",
+    "VehicleMissionTooltipDeleteArrives": "This burn's delete is on its way to the vehicle. The burn still flies if it is due to light before the delete arrives.",
+    "VehicleMissionTooltipUploadArrivesLate": "This burn's last change arrives after the burn is due to light, so the vehicle flies it as it was before, or not at all if the burn is new. Move the burn later.",
+    "VehicleMissionTooltipHandFlownBlackout": "The vehicle will have no signal when this burn lights, and burns are set to be flown by hand. Switch the burn to Auto so it flies without signal.",
+    "VehicleMissionTooltipComms": "Range from the ground stations with the vehicle's strongest antenna, against how near and far each body on the mission gets. Planets and moons can still block the signal.",
+    "SettingsSimulationWarpStopSignalLostBeforeBurn": "Signal Lost Before a Hand-Flown Burn",
+    "SettingsSimulationWarpStopBurnWontUpload": "Burn Change Arrives After It Lights"
   },
   "literals": {
     " PENDING": " 件の未適用の変更",
@@ -5659,6 +5668,7 @@
     "Comms|Full": "完全制御",
     "Comms|Attitude only": "姿勢制御のみ",
     "Comms|Uploaded burns only": "送信済みの噴射のみ",
+    "Comms|Burns on board only": "搭載済みの噴射のみ",
     "Comms|None": "なし",
     "Comms|Signal: ": "信号: ",
     "Comms|\nControl: ": "\n制御: ",

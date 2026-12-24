@@ -1,8 +1,8 @@
 {
-  "archive": "KsaBabel-0.2.7.zip",
-  "sha256": "ab867fca994660d3dadecec1a715bd9fb201b92dc809ea98248174ae10828928",
+  "archive": "KsaBabel-0.2.8.zip",
+  "sha256": "e50cfc677a8fa06bdac53b2e7e7f937515e095b25d80fa46ae06c4e4ca3b77ee",
   "files": 26,
-  "bytes": 2867829,
+  "bytes": 2870353,
   "install_root": "KsaBabel",
   "loader_bundled": false,
   "game_binaries_included": false,

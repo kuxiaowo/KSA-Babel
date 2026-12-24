@@ -1,6 +1,6 @@
-name = "KSA Babel 6067"
-version = "0.2.7"
-description = "Nine-language UI localization with English fallback for inspected KSA build 6067; native-speaker review pending"
+name = "KSA Babel 6121"
+version = "0.2.8"
+description = "Nine-language UI localization with English fallback for inspected KSA build 6121; native-speaker review pending"
 assets = []
 
 [StarMap]

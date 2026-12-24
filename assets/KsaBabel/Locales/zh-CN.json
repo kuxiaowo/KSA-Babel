@@ -558,7 +558,16 @@
     "SettingsGraphicsVolumetricsPlumeTrailShadows": "尾焰轨迹阴影",
     "SettingsGraphicsVolumetricsExplosionQuality": "爆炸效果质量",
     "SettingsGraphicsVolumetricsMaxExplosionInstances": "爆炸实例数量上限",
-    "SettingsInterfaceOrbitBurnPathColor": "机动轨迹颜色"
+    "SettingsInterfaceOrbitBurnPathColor": "机动轨迹颜色",
+    "AlertVehicleMissionReplanNoSignal": "任务规划器丢弃了第 {Step} 步之后重新瞄准的机动：无信号。重新建立联络后，在任务规划器中重新规划。",
+    "AlertVehicleMissionCorrectionNoSignal": "任务规划器丢弃了第 {Step} 步的修正：无信号。重新建立联络后，在任务规划器中重新规划。",
+    "VehicleMissionTooltipUploadArrives": "此机动的最后一次变更正在传送到载具。在变更抵达前，载具会按原样执行机动；如果这是新机动，则不会执行。",
+    "VehicleMissionTooltipDeleteArrives": "此机动的删除命令正在传送到载具。如果机动在删除命令抵达前就该点火，仍会执行。",
+    "VehicleMissionTooltipUploadArrivesLate": "此机动的最后一次变更将在机动应点火之后才抵达，因此载具会按原样执行机动；如果这是新机动，则不会执行。请将机动推后。",
+    "VehicleMissionTooltipHandFlownBlackout": "此机动点火时载具将无信号，而机动设置为手动飞行。请切换为自动，使其能在无信号时执行。",
+    "VehicleMissionTooltipComms": "根据载具最强天线与地面站的通信范围，比较任务中各天体的最近和最远距离。行星和卫星仍可能遮挡信号。",
+    "SettingsSimulationWarpStopSignalLostBeforeBurn": "手动机动点火前信号丢失",
+    "SettingsSimulationWarpStopBurnWontUpload": "机动变更将在点火后抵达"
   },
   "literals": {
     "SETTINGS": "设置",
@@ -3688,6 +3697,7 @@
     "Comms|Full": "完全控制",
     "Comms|Attitude only": "仅姿态控制",
     "Comms|Uploaded burns only": "仅执行已上传的机动",
+    "Comms|Burns on board only": "仅执行已上传的机动",
     "Comms|None": "无",
     "Comms|Signal: ": "信号: ",
     "Comms|\nControl: ": "\n控制: ",
