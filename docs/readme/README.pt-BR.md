@@ -1,6 +1,6 @@
 # KSA Babel · 喵语塔
 
-A versão candidata 0.2.7 é compatível com o KSA 2026.12.7.6067 para Windows x64 e o StarMap 0.5.4. A versão publicada 0.2.6 corresponde à compilação 5949. [6067](../../reports/0.2.7-6067适配与验证.md)
+A versão candidata 0.2.7 é compatível com o KSA 2026.12.16.6121 para Windows x64 e o StarMap 0.5.4. A versão publicada 0.2.6 corresponde à compilação 5949. [6067](../../reports/0.2.8-6121适配与验证.md)
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja-JP.md) · [Русский](README.ru-RU.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [Español](README.es-ES.md) · [Português (Brasil)](README.pt-BR.md)
 
@@ -28,8 +28,8 @@ Esta versão abrange interface, dicas, peças, substâncias e fases da matéria,
 
 Baixe os arquivos em [KSA Babel Releases](https://github.com/kuxiaowo/KSA-Babel/releases). Os pacotes 0.2.6 são versões estáveis.
 
-- **Com StarMap/Borea já instalado:** use `KsaBabel-0.2.7.zip`; coloque a pasta `KsaBabel` no diretório `mods` do perfil selecionado e ative o mod. Consulte a [instalação padrão](../../README-生态安装.md).
-- **Com inicializador incluído:** extraia `KsaBabel-0.2.7-6067-Portable.zip` na pasta que contém `KSA.exe` e execute `KsaBabel/KsaBabelLauncher.exe`. Consulte a [instalação portátil](../../README-便携Mod.md). Requer .NET 10 x64 Runtime.
+- **Com StarMap/Borea já instalado:** use `KsaBabel-0.2.8.zip`; coloque a pasta `KsaBabel` no diretório `mods` do perfil selecionado e ative o mod. Consulte a [instalação padrão](../../README-生态安装.md).
+- **Com inicializador incluído:** extraia `KsaBabel-0.2.8-6121-Portable.zip` na pasta que contém `KSA.exe` e execute `KsaBabel/KsaBabelLauncher.exe`. Consulte a [instalação portátil](../../README-便携Mod.md). Requer .NET 10 x64 Runtime.
 
 A partir da versão 0.2.1, o ID do mod, os diretórios de instalação e o prefixo dos arquivos são **`KsaBabel`**; o assembly do plugin é `KsaBabel.dll` e o inicializador portátil é `KsaBabel/KsaBabelLauncher.exe`. O idioma é salvo em `KsaBabel/settings.json` do perfil atual. Na primeira inicialização, somente se esse novo arquivo não existir, o Babel importa um valor válido de `locale` do antigo `KsaChinese/settings.json` do mesmo perfil. As novas configurações já existentes não são sobrescritas e o arquivo antigo não é alterado.
 

@@ -233,12 +233,6 @@ public static class EnumComboDisplayPatch
         .SelectMany(m=>PatchProcessor.GetOriginalInstructions(m).Select(i=>i.operand).OfType<MethodInfo>())
         .Where(m=>m.DeclaringType==typeof(ImGuiHelper)&&m.Name is "DrawCombo" or "DrawComboWithTooltips"
             &&m.IsGenericMethod&&!m.ContainsGenericParameters&&m.GetGenericArguments().Length==1&&m.GetGenericArguments()[0].IsEnum)
-        // 6067 forwards the four-argument overload to the visible-values overload.
-        .Append(AccessTools.GetDeclaredMethods(typeof(ImGuiHelper)).Single(m => m.Name == "DrawCombo"
-            && m.IsGenericMethodDefinition && m.GetParameters().Length == 5
-            && m.GetParameters()[3].ParameterType.IsGenericType
-            && m.GetParameters()[3].ParameterType.GetGenericTypeDefinition() == typeof(ReadOnlySpan<>))
-            .MakeGenericMethod(typeof(SignalLossControl)))
         .Distinct();
     public static bool Preview(ImString id,ImString value,ImGuiComboFlags flags)
         =>ImGui.BeginCombo(id,ExpandedUi.PlainCaption(value),flags);

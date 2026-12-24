@@ -43,7 +43,7 @@ public sealed class LanguagePlugin
 {
     private Harmony? _patches;
     public static bool SupportsGameVersion(string? version)
-        => version is "2026.12.7.6067";
+        => version is "2026.12.16.6121";
 
     public static bool HasLegacyConflict(IEnumerable<ModEntry> mods)
         => mods.Any(mod => mod.Enabled && string.Equals(mod.Id, "KsaChinese", StringComparison.OrdinalIgnoreCase));
@@ -62,21 +62,21 @@ public sealed class LanguagePlugin
         var gameVersion = typeof(KSA.Program).Assembly.GetName().Version?.ToString();
         if (!SupportsGameVersion(gameVersion))
         {
-            Runtime.Log($"Chinese mod disabled: supported build is 2026.12.7.6067; found {gameVersion}.");
+            Runtime.Log($"Chinese mod disabled: supported build is 2026.12.16.6121; found {gameVersion}.");
             return;
         }
         try
         {
             Compatibility.Validate(Path.GetDirectoryName(typeof(KSA.Program).Assembly.Location)!, Path.Combine(Runtime.ModRoot,"compatibility.json"));
             Runtime.Initialize();
-            _patches = new Harmony("local.ksa.babel.6067");
+            _patches = new Harmony("local.ksa.babel.6121");
             _patches.PatchAll(typeof(LanguagePlugin).Assembly);
             Runtime.IsActive = true;
             Runtime.Log($"Initialized UI language mod for game {gameVersion}.");
         }
         catch (Exception error)
         {
-            _patches?.UnpatchAll("local.ksa.babel.6067");
+            _patches?.UnpatchAll("local.ksa.babel.6121");
             _patches = null;
             Runtime.IsActive = false;
             Runtime.RestoreProvider();
@@ -97,7 +97,7 @@ public sealed class LanguagePlugin
     {
         if (_patches is null) return;
         Runtime.RestoreProvider();
-        _patches.UnpatchAll("local.ksa.babel.6067");
+        _patches.UnpatchAll("local.ksa.babel.6121");
         Runtime.IsActive = false;
     }
 }
@@ -162,7 +162,10 @@ public static class Runtime
             LString? original=field?.GetValue(null) as LString;
             if(original is null) NativeStrings.TryGet(LStringId.From(entry.Key),out original);
             if (original is null)
-                throw new InvalidDataException($"Unknown native resource ID: {entry.Key}");
+            {
+                Log($"Skipped unavailable native resource ID on this build: {entry.Key}");
+                continue;
+            }
             if (!Tokens(original.Template).SequenceEqual(Tokens(entry.Value)))
                 throw new InvalidDataException($"Placeholder mismatch: {entry.Key}");
             next.Add(original.Id, entry.Value);

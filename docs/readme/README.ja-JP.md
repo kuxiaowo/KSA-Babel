@@ -1,6 +1,6 @@
 # KSA Babel · 喵语塔
 
-リリース候補 0.2.7 は Windows x64 版 KSA 2026.12.7.6067 と StarMap 0.5.4 に対応します。公開済みの 0.2.6 はビルド 5949 用です。 [6067](../../reports/0.2.7-6067适配与验证.md)
+リリース候補 0.2.7 は Windows x64 版 KSA 2026.12.16.6121 と StarMap 0.5.4 に対応します。公開済みの 0.2.6 はビルド 5949 用です。 [6067](../../reports/0.2.8-6121适配与验证.md)
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja-JP.md) · [Русский](README.ru-RU.md) · [Deutsch](README.de-DE.md) · [Français](README.fr-FR.md) · [Italiano](README.it-IT.md) · [Español](README.es-ES.md) · [Português (Brasil)](README.pt-BR.md)
 
@@ -28,8 +28,8 @@ English · 简体中文 · 日本語 · Русский · Deutsch · Français �
 
 [KSA Babel Releases](https://github.com/kuxiaowo/KSA-Babel/releases) からダウンロードしてください。0.2.6 のパッケージは正式版です。
 
-- **StarMap/Borea を導入済みの場合：** `KsaBabel-0.2.7.zip` を使用します。中の `KsaBabel` フォルダーを選択したプロファイルの `mods` ディレクトリに配置し、その Mod を有効にしてください。[通常のインストール手順](../../README-生态安装.md)を参照してください。
-- **ランチャー同梱版：** `KsaBabel-0.2.7-6067-Portable.zip` を `KSA.exe` があるフォルダーに展開し、`KsaBabel/KsaBabelLauncher.exe` を実行してください。[ポータブル版のインストール手順](../../README-便携Mod.md)を参照してください。.NET 10 x64 Runtime が必要です。
+- **StarMap/Borea を導入済みの場合：** `KsaBabel-0.2.8.zip` を使用します。中の `KsaBabel` フォルダーを選択したプロファイルの `mods` ディレクトリに配置し、その Mod を有効にしてください。[通常のインストール手順](../../README-生态安装.md)を参照してください。
+- **ランチャー同梱版：** `KsaBabel-0.2.8-6121-Portable.zip` を `KSA.exe` があるフォルダーに展開し、`KsaBabel/KsaBabelLauncher.exe` を実行してください。[ポータブル版のインストール手順](../../README-便携Mod.md)を参照してください。.NET 10 x64 Runtime が必要です。
 
 0.2.1 から、Mod ID、インストール先ディレクトリ、アーカイブ名の接頭辞は **`KsaBabel`** です。プラグインのアセンブリは `KsaBabel.dll`、ポータブル版のランチャーは `KsaBabel/KsaBabelLauncher.exe` です。言語設定は現在のプロファイルの `KsaBabel/settings.json` に保存します。初回起動時、新しい設定ファイルが存在しない場合に限り、同じプロファイルにある旧 `KsaChinese/settings.json` から有効な `locale` を取り込みます。既存の新しい設定は上書きせず、旧ファイルも変更しません。
 

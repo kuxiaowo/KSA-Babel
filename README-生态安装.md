@@ -1,8 +1,8 @@
 # KSA Babel：StarMap / Borea 安装与迁移
 
-公开发行版 0.2.6 对应 5949。以下说明适用于从本源码构建的 0.2.7（6067）。
+公开发行版 0.2.6 对应 5949。以下说明适用于本源码构建的 0.2.8（6121）。
 
-0.2.7 开发版的包名为 **KsaBabel-0.2.7.zip**；旧公共目录中的 v0.1.6 属于原 KSA Chinese 项目。只适配 Windows x64 的 KSA **2026.12.7.6067**，需要 .NET 10 x64 Runtime 和 **StarMap 0.5.4**。包不附带加载器、启动器或游戏文件。代码和译文为 MIT；Noto Sans SC 字体子集为 OFL-1.1，来源见包内 THIRD_PARTY.md 和许可文件。新增语言为 AI 翻译与复核预览，尚无独立母语审校。
+0.2.8 版本的包名为 **KsaBabel-0.2.8.zip**；旧公共目录中的 v0.1.6 属于原 KSA Chinese 项目。只适配 Windows x64 的 KSA **2026.12.16.6121**，需要 .NET 10 x64 Runtime 和 **StarMap 0.5.4**。包不附带加载器、启动器或游戏文件。代码和译文为 MIT；Noto Sans SC 字体子集为 OFL-1.1，来源见包内 THIRD_PARTY.md 和许可文件。新增语言为 AI 翻译与复核预览，尚无独立母语审校。
 
 0.2.1 使用独立模组 ID **`KsaBabel`**，安装目录和包名前缀均为 `KsaBabel`，插件程序集为 `KsaBabel.dll`。**必须先禁用旧 `KsaChinese` 模组；旧模组仍启用时，Babel 拒绝激活。** 备份个人档案后再迁移，不要同时启用两个 Babel 副本。
 

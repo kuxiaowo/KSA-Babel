@@ -6,7 +6,7 @@
 
 通过 StarMap 加载的 **Kitten Space Agency 多语言本地化框架**。KSA Babel 提供语言包、游戏内语言菜单、显示适配与共享字体子集，不替换游戏可执行文件或原始资源。
 
-6067 候选版为 0.2.7，适配 Windows x64 KSA 2026.12.7.6067 和 StarMap 0.5.4。已发布的 0.2.6 适配 5949。 [6067](../../reports/0.2.7-6067适配与验证.md)
+6121 正式版为 0.2.7，适配 Windows x64 KSA 2026.12.16.6121 和 StarMap 0.5.4。已发布的 0.2.6 适配 5949。 [6067](../../reports/0.2.8-6121适配与验证.md)
 
 **翻译确认与英文模式：**维护者本人仅确认了简体中文译文。日语、俄语、德语、法语、意大利语、西班牙语和巴西葡萄牙语由 GPT 结合 KSA 语境、参考 KSP 航天专业术语翻译与复核，尚无独立母语审校；日语部分初始译文来自已署名的 MIT 项目 KsaUiLanguages。英文模式显示 KSA 原有英文文本，并保留模组新增的 `Language` 语言菜单。11 个动态模板用于多语言文本拼接和原文回退，不表示改写了 11 处游戏英文。
 
@@ -36,8 +36,8 @@
 
 从 [KSA Babel Releases](https://github.com/kuxiaowo/KSA-Babel/releases) 下载。0.2.6 安装包为正式版。
 
-- **已有 StarMap／Borea：** 使用 `KsaBabel-0.2.7.zip`，把其中的 `KsaBabel` 文件夹放入所选档案的 `mods` 目录，并启用该模组。详见[标准安装](../../README-生态安装.md)。
-- **随包启动器：** 将 `KsaBabel-0.2.7-6067-Portable.zip` 解压到含 `KSA.exe` 的游戏目录，运行 `KsaBabel/KsaBabelLauncher.exe`。详见[便携安装](../../README-便携Mod.md)。需要 .NET 10 x64 Runtime。
+- **已有 StarMap／Borea：** 使用 `KsaBabel-0.2.8.zip`，把其中的 `KsaBabel` 文件夹放入所选档案的 `mods` 目录，并启用该模组。详见[标准安装](../../README-生态安装.md)。
+- **随包启动器：** 将 `KsaBabel-0.2.8-6121-Portable.zip` 解压到含 `KSA.exe` 的游戏目录，运行 `KsaBabel/KsaBabelLauncher.exe`。详见[便携安装](../../README-便携Mod.md)。需要 .NET 10 x64 Runtime。
 
 从 0.2.1 起，模组 ID、安装目录和安装包前缀为 **`KsaBabel`**，插件程序集为 `KsaBabel.dll`，便携启动器为 `KsaBabel/KsaBabelLauncher.exe`。语言设置保存在当前档案的 `KsaBabel/settings.json`。首启时，仅在新设置文件不存在的情况下，才从同一档案旧 `KsaChinese/settings.json` 导入有效的 `locale`；不覆盖已有新设置，也不修改旧文件。
 

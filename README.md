@@ -6,13 +6,13 @@
 
 A multilingual localization framework for **Kitten Space Agency**, loaded through StarMap. KSA Babel provides language packs, an in-game language menu, display adapters and a shared font subset. It does not replace the game executable or game resources.
 
-The 0.2.7 candidate targets Windows x64 **KSA 2026.12.7.6067** and **StarMap 0.5.4**. The published 0.2.6 release targets 5949.
+The 0.2.8 release targets Windows x64 **KSA 2026.12.16.6121** and **StarMap 0.5.4**. The published 0.2.6 release targets 5949.
 
-**Translation review and English mode:** The maintainer has personally confirmed the prior Simplified Chinese scope. The Japanese, Russian, German, French, Italian, Spanish and Brazilian Portuguese packs include model-assisted translations. The 6067 additions use local Qwen3.5 drafts and targeted terminology and format checks. All seven languages await independent native-speaker review. Some initial Japanese translations came from the credited MIT-licensed KsaUiLanguages project. English mode displays KSA's original English text and retains the mod's added `Language` menu. The 11 dynamic entries support multilingual text composition and original-English fallback; they do not mean 11 rewritten game texts.
+**Translation review and English mode:** The maintainer has personally confirmed the prior Simplified Chinese scope. The Japanese, Russian, German, French, Italian, Spanish and Brazilian Portuguese packs include model-assisted translations. The 6121 additions use local Qwen3.5 drafts and targeted terminology and format checks. All seven languages await independent native-speaker review. Some initial Japanese translations came from the credited MIT-licensed KsaUiLanguages project. English mode displays KSA's original English text and retains the mod's added `Language` menu. The 11 dynamic entries support multilingual text composition and original-English fallback; they do not mean 11 rewritten game texts.
 
 **Chinese-focused edition:** [KSA Chinese / KSA-CHINESE](https://github.com/kuxiaowo/KSA-CHINESE), mod ID `KsaChinese`, offers English / Simplified Chinese switching. Its current release is [v0.1.10](https://github.com/kuxiaowo/KSA-CHINESE/releases/tag/v0.1.10), with standard archive `KsaChinese-0.1.10.zip`; it targets the inspected Windows x64 KSA 2026.11.25.5949 build with StarMap 0.5.4. It has its own [Borea catalog entry](https://github.com/KSAModding/content-index/blob/main/listings/KsaChinese.toml). Babel is the independent nine-language mod with ID `KsaBabel`. Choose the appropriate edition and do not enable both in the same profile.
 
-The 6067 candidate covers signal loss, communication rules, mission planning, resource transfer, engineering readouts, four tank names and all 281 changelog lines. [Windows verification](reports/0.2.7-6067适配与验证.md)
+The 6121 release covers signal loss, communication rules, mission planning, resource transfer, engineering readouts, four tank names and all 281 changelog lines. [Windows verification](reports/0.2.8-6121适配与验证.md)
 
 ## Languages and scope
 
@@ -34,10 +34,10 @@ The reviewed scope includes UI, tooltips, parts, substances and phases, gauges a
 
 ## Install
 
-Download from [KSA Babel Releases](https://github.com/kuxiaowo/KSA-Babel/releases). The published 0.2.6 packages target 5949. For 6067, build the 0.2.7 candidate packages described below.
+Download from [KSA Babel Releases](https://github.com/kuxiaowo/KSA-Babel/releases). The published 0.2.6 packages target 5949. For 6121, use the 0.2.8 release packages described below.
 
-- **Existing StarMap/Borea:** use `KsaBabel-0.2.7.zip`; put its `KsaBabel` folder in the selected profile's `mods` directory and enable that mod. See [standard installation](README-生态安装.md).
-- **Bundled launcher:** extract `KsaBabel-0.2.7-6067-Portable.zip` into the folder containing `KSA.exe`, then run `KsaBabel/KsaBabelLauncher.exe`. See [portable installation](README-便携Mod.md). Requires .NET 10 x64 Runtime.
+- **Existing StarMap/Borea:** use `KsaBabel-0.2.8.zip`; put its `KsaBabel` folder in the selected profile's `mods` directory and enable that mod. See [standard installation](README-生态安装.md).
+- **Bundled launcher:** extract `KsaBabel-0.2.8-6121-Portable.zip` into the folder containing `KSA.exe`, then run `KsaBabel/KsaBabelLauncher.exe`. See [portable installation](README-便携Mod.md). Requires .NET 10 x64 Runtime.
 
 From 0.2.1, the mod ID, installation directories and archive prefix are **`KsaBabel`**; the plugin assembly is `KsaBabel.dll` and the portable launcher is `KsaBabel/KsaBabelLauncher.exe`. Language settings are stored in the current profile's `KsaBabel/settings.json`. On first startup, only if that new file does not exist, Babel imports a valid `locale` from the same profile's old `KsaChinese/settings.json`. Existing new settings are never overwritten and the old file is not changed.
 

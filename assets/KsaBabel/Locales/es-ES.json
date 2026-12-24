@@ -558,7 +558,16 @@
     "LaunchMenuTooltipShortTanks": "El aire y el agua provienen de los tanques del vehículo. Stock All los rellena hasta donde llega; añadir capacidad de tanque requiere el editor de vehículos.",
     "LifeSupportTooltipFillTanks": "Rellena los tanques de aire y agua de la nave para cubrir el plan de tripulación más un margen del {Margin}%, o hasta lleno si eso no es suficiente. Los tanques nunca se vacían.",
     "LifeSupportTooltipTankSupply": "El aire y el agua provienen de tanques que comparte toda la nave. Lo que contienen los tanques ahora, lo que contendrán cuando estén llenos y lo que necesita la misión más el margen. Solo cuentan los tanques con afinidad de rol Aire o Agua.",
-    "LifeSupportTooltipTankMissing": "Incluso llenos, los tanques de la nave no pueden cubrir la misión más el margen. Añade un tanque y establece su Afinidad de Rol a este suministro en la ventana del componente."
+    "LifeSupportTooltipTankMissing": "Incluso llenos, los tanques de la nave no pueden cubrir la misión más el margen. Añade un tanque y establece su Afinidad de Rol a este suministro en la ventana del componente.",
+    "AlertVehicleMissionReplanNoSignal": "Mission Planner dropped the re-aimed burns after step {Step}: no signal. Re-plan them in the Mission Planner once in contact.",
+    "AlertVehicleMissionCorrectionNoSignal": "Mission Planner dropped the correction for step {Step}: no signal. Re-plan it in the Mission Planner once in contact.",
+    "VehicleMissionTooltipUploadArrives": "This burn's last change is on its way to the vehicle. Until it arrives the vehicle flies the burn as it was before, or not at all if the burn is new.",
+    "VehicleMissionTooltipDeleteArrives": "This burn's delete is on its way to the vehicle. The burn still flies if it is due to light before the delete arrives.",
+    "VehicleMissionTooltipUploadArrivesLate": "This burn's last change arrives after the burn is due to light, so the vehicle flies it as it was before, or not at all if the burn is new. Move the burn later.",
+    "VehicleMissionTooltipHandFlownBlackout": "The vehicle will have no signal when this burn lights, and burns are set to be flown by hand. Switch the burn to Auto so it flies without signal.",
+    "VehicleMissionTooltipComms": "Range from the ground stations with the vehicle's strongest antenna, against how near and far each body on the mission gets. Planets and moons can still block the signal.",
+    "SettingsSimulationWarpStopSignalLostBeforeBurn": "Signal Lost Before a Hand-Flown Burn",
+    "SettingsSimulationWarpStopBurnWontUpload": "Burn Change Arrives After It Lights"
   },
   "literals": {
     " PENDING": " PENDIENTES",
@@ -5659,6 +5668,7 @@
     "Comms|Full": "Control total",
     "Comms|Attitude only": "Solo actitud",
     "Comms|Uploaded burns only": "Solo maniobras cargadas",
+    "Comms|Burns on board only": "Solo maniobras a bordo",
     "Comms|None": "Ninguno",
     "Comms|Signal: ": "Señal: ",
     "Comms|\nControl: ": "\nControl: ",

@@ -1,4 +1,4 @@
-KSA Babel · 喵语塔 0.2.7 — 6067 九语种开发版
+KSA Babel · 喵语塔 0.2.8 — 6121 九语种本地适配版
 
 项目与下载：https://github.com/kuxiaowo/KSA-Babel
 独立模组ID、安装目录与包名前缀为KsaBabel；插件程序集为KsaBabel.dll。
@@ -6,10 +6,10 @@ KSA Babel · 喵语塔 0.2.7 — 6067 九语种开发版
 旧KsaChinese启用时Babel拒绝激活；请先禁用旧模组。
 本项目已有独立的Borea公共目录条目KsaBabel；0.2.6通过stable通道正式发布。
 
-仅适配 compatibility.json 中检查过的 KSA 2026.12.7.6067 文件。
+仅适配 compatibility.json 中检查过的 KSA 2026.12.16.6121 文件。
 通过 StarMap 0.5.4 加载，需要 .NET 10 x64 Runtime。
 标准包供 StarMap/Borea 安装，见 README-生态安装.md；加载器需单独安装。
-标准包名为KsaBabel-0.2.7.zip，便携包名为KsaBabel-0.2.7-6067-Portable.zip。
+标准包名为KsaBabel-0.2.8.zip，便携包名为KsaBabel-0.2.8-6121-Portable.zip。
 便携包的启动和卸载说明位于游戏目录下 KsaBabel/README-便携Mod.md；
 README-安装卸载.md 为 5602 旧版独立安装流程，不适用于本版。
 
@@ -34,4 +34,4 @@ resx 不单独激活显示，主要界面也需要代码补丁。
 本包不含游戏DLL、原Core资源、反编译源码、KSP字典或个人存档。
 
 
-6067 新增通信与失联控制、任务规划、工程读数、资源转移、目的地和四种空气及水储罐显示名。随包日志 281 行，去重后 268 条。
+6121 在 6067 基础上新增通信信号、控制点、信号延迟、天线功率与增益、屏幕空间阴影、海滩岩石及空气动力学壳体等功能。6121 的 152 条更新正文仍待人工中文复核。
